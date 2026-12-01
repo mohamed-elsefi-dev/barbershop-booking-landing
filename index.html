@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صالون فيد للحلاقة | احجز موعدك</title>
+<meta name="description" content="صفحة هبوط لصالون حلاقة رجالي مع حجز مواعيد تفاعلي وإرسال الحجز على واتساب.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0f12;--bg2:#13161a;--card:#171b20;--line:rgba(255,255,255,.09);--red:#e4452f;--red2:#ff6a4d;--ink:#f4f1ec;--muted:#a3a8b0}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Cairo','Segoe UI',Tahoma,sans-serif;font-size:17px;line-height:1.8;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,100% - 44px);margin-inline:auto}
+header{position:fixed;inset:0 0 auto 0;z-index:20;background:rgba(13,15,18,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:70px}
+.logo{font-weight:800;font-size:22px;display:flex;gap:10px;align-items:center}.logo b{color:var(--red2)}
+.logo i{width:36px;height:36px;border-radius:10px;background:var(--red);display:grid;place-items:center;font-style:normal;font-size:18px}
+nav ul{display:flex;gap:30px;list-style:none;color:var(--muted);font-weight:600;font-size:15.5px}nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 30px;border-radius:12px;background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;font:700 17px 'Cairo',sans-serif;border:0;cursor:pointer;transition:.4s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px -12px rgba(228,69,47,.7)}
+.btn.o{background:transparent;border:1.5px solid var(--line);color:var(--ink)}.btn.o:hover{border-color:var(--red2);box-shadow:none}
+.hero{min-height:100vh;display:flex;align-items:center;padding:110px 0 70px;background:radial-gradient(800px 500px at 80% 30%,rgba(228,69,47,.18),transparent 70%),linear-gradient(180deg,#0d0f12,#111418)}
+.hero .g{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.tag{display:inline-block;color:var(--red2);font-weight:700;border:1px solid rgba(255,106,77,.35);border-radius:999px;padding:3px 16px;font-size:14.5px;margin-bottom:20px}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.25;font-weight:800;margin-bottom:18px}h1 em{font-style:normal;color:var(--red2)}
+.hero p{color:var(--muted);font-size:19px;max-width:500px;margin-bottom:30px}.cta{display:flex;gap:14px;flex-wrap:wrap}
+.poles{display:flex;justify-content:center}
+.pole{width:150px;height:340px;border-radius:75px;border:4px solid #e9e4dc;background:repeating-linear-gradient(-45deg,#e4452f 0 26px,#f4f1ec 26px 52px,#2563eb 52px 78px,#f4f1ec 78px 104px);background-size:147.08px 147.08px;animation:spin 6s linear infinite;box-shadow:0 30px 60px -20px rgba(0,0,0,.8),inset 0 0 40px rgba(0,0,0,.35)}
+@keyframes spin{to{background-position:0 147.08px}}
+section{padding:96px 0}.sub{background:var(--bg2)}
+.eb{color:var(--red2);font-weight:700;font-size:15px}h2{font-size:clamp(28px,4vw,40px);font-weight:800;line-height:1.35;margin:6px 0 40px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.s{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transition:.5s}.s:hover{transform:translateY(-6px);border-color:rgba(255,106,77,.5)}
+.s h3{font-size:19px}.s p{color:var(--muted);font-size:15px;margin:4px 0 14px}.s b{color:var(--red2);font-size:22px}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.m{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;text-align:center}
+.av{width:84px;height:84px;margin:0 auto 12px;border-radius:50%;background:linear-gradient(135deg,var(--red),#7c2a1d);display:grid;place-items:center;font-size:32px;font-weight:800}
+.m span{color:var(--muted);font-size:14.5px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;gap:14px}
+label{font-size:14.5px;color:var(--muted);display:grid;gap:6px}
+input,select{height:48px;border-radius:12px;border:1px solid var(--line);background:#0f1215;color:var(--ink);padding:0 14px;font:inherit}
+input:focus,select:focus{outline:2px solid var(--red2)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.slot{height:42px;border-radius:10px;border:1px solid var(--line);background:#0f1215;color:var(--ink);font:600 14px 'Cairo';cursor:pointer;transition:.25s}
+.slot.on{background:var(--red);border-color:var(--red)}.slot:disabled{opacity:.3;text-decoration:line-through;cursor:not-allowed}
+.hrs{display:grid;gap:10px}.hrs div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:8px}
+.ok{display:none;color:#4ade80;font-weight:700}
+footer{text-align:center;color:var(--muted);font-size:13.5px;padding:26px;border-top:1px solid var(--line)}
+@media(max-width:860px){nav ul{display:none}.hero .g,.book{grid-template-columns:1fr}.poles{order:-1}.pole{width:100px;height:220px;background-size:100% 140px}.svc,.team{grid-template-columns:1fr}section{padding:72px 0}.hero{padding-top:100px}}
+@keyframes spin2{to{background-position:0 140px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#"><i>✂</i>صالون <b>فيد</b></a><nav><ul><li><a href="#svc">الخدمات</a></li><li><a href="#team">الحلاقين</a></li><li><a href="#book">الحجز</a></li></ul></nav><a class="btn" style="height:42px;padding:0 20px;font-size:15px" href="#book">احجز</a></div></header>
+<section class="hero"><div class="wrap g"><div>
+<span class="tag">حلاقة رجالي · المنوفية</span>
+<h1>لوك نضيف،<br><em>من أول قعدة</em></h1>
+<p>قص دقيق، دقن مظبوطة، وجو محترم. احجز موعدك من الموبايل في ثواني ومتستناش في الدور.</p>
+<div class="cta"><a class="btn" href="#book">احجز موعد</a><a class="btn o" href="#svc">شوف الخدمات</a></div></div>
+<div class="poles"><div class="pole" aria-hidden="true"></div></div></div></section>
+
+<section id="svc" class="sub"><div class="wrap"><span class="eb">الخدمات</span><h2>اختار اللي يناسبك</h2><div class="svc">
+<div class="s"><h3>قص شعر</h3><p>قصة حسب شكل الوجه، بالماكينة والمقص.</p><b>80 ج</b></div>
+<div class="s"><h3>تحديد دقن</h3><p>تحديد وتشذيب بالموس مع فوطة سخنة.</p><b>50 ج</b></div>
+<div class="s"><h3>قص + دقن</h3><p>الباكيدج الكامل للوك متكامل.</p><b>120 ج</b></div>
+<div class="s"><h3>حلاقة ملكي</h3><p>حلاقة كاملة بالموس وتدليك وفوطة سخنة.</p><b>100 ج</b></div>
+<div class="s"><h3>تنظيف بشرة</h3><p>ماسك وتنظيف عميق في 20 دقيقة.</p><b>150 ج</b></div>
+<div class="s"><h3>قص أطفال</h3><p>لحد 12 سنة، بصبر وهدوء.</p><b>60 ج</b></div></div>
+<p style="color:var(--muted);font-size:13.5px;margin-top:18px">الأسعار تجريبية لأغراض العرض.</p></div></section>
+
+<section id="team"><div class="wrap"><span class="eb">الفريق</span><h2>إيدين شاطرة</h2><div class="team">
+<div class="m"><div class="av">م</div><h3>معلم مصطفى</h3><span>خبرة 12 سنة · فيد وكلاسيك</span></div>
+<div class="m"><div class="av">ك</div><h3>كابتن كريم</h3><span>خبرة 7 سنين · تدرّج ودقن</span></div>
+<div class="m"><div class="av">ي</div><h3>يوسف</h3><span>خبرة 5 سنين · قصات عصرية</span></div></div></div></section>
+
+<section id="book" class="sub"><div class="wrap book"><div>
+<span class="eb">الحجز</span><h2>احجز موعدك دلوقتي</h2>
+<div class="hrs"><div><span>السبت - الخميس</span><b>١٠ ص - ١٢ م</b></div><div><span>الجمعة</span><b>٢ ظ - ١٢ م</b></div><div><span>العنوان</span><b>شبين الكوم (تجريبي)</b></div></div>
+<p style="color:var(--muted);margin-top:18px">اختار الخدمة واليوم والميعاد، وهيتبعت الحجز على واتساب الصالون للتأكيد.</p></div>
+<form id="f"><label>الاسم<input id="nm" required placeholder="اسمك"></label>
+<label>الخدمة<select id="sv"><option>قص شعر</option><option>تحديد دقن</option><option>قص + دقن</option><option>حلاقة ملكي</option><option>تنظيف بشرة</option><option>قص أطفال</option></select></label>
+<label>اليوم<input type="date" id="dt" required></label>
+<label>الميعاد<div class="slots" id="sl"></div></label>
+<button class="btn" type="submit">تأكيد الحجز</button><div class="ok" id="ok">تم تجهيز حجزك، هيتفتح واتساب للتأكيد ✓</div></form></div></section>
+<footer>نموذج تصميم لأغراض العرض فقط. صُمم بواسطة محمد الصيفي.</footer>
+<script>
+const sl=document.getElementById('sl'),dt=document.getElementById('dt');let pick='';
+const d=new Date();dt.min=d.toISOString().slice(0,10);dt.value=dt.min;
+function slots(){sl.innerHTML='';const seed=[...dt.value].reduce((a,c)=>a+c.charCodeAt(0),0);
+['10:00','11:00','12:00','1:00','2:00','3:00','4:00','5:00','6:00','7:00','8:00','9:00'].forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.className='slot';b.textContent=t;b.disabled=(seed+i*7)%5===0;b.onclick=()=>{pick=t;[...sl.children].forEach(x=>x.classList.toggle('on',x===b))};sl.appendChild(b)});pick=''}
+dt.onchange=slots;slots();
+document.getElementById('f').onsubmit=e=>{e.preventDefault();if(!pick){alert('اختار ميعاد');return}
+const m=`حجز جديد%0Aالاسم: ${nm.value}%0Aالخدمة: ${sv.value}%0Aاليوم: ${dt.value}%0Aالميعاد: ${pick}`;document.getElementById('ok').style.display='block';setTimeout(()=>window.open('https://wa.me/?text='+m,'_blank'),700)}
+</script>
+</body></html>
